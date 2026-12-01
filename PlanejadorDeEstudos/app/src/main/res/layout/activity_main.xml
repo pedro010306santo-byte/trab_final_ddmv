@@ -1,0 +1,9 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/fundo" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/fundo" android:padding="20dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:text="Planejador de Estudos" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Body" android:text="Organize o tempo de estudo e consulte os planos já registrados." />
+<ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/ilustracao_estudos" android:adjustViewBounds="true" android:maxHeight="200dp" android:layout_marginTop="22dp" android:scaleType="fitCenter" android:contentDescription="Ilustração de um livro aberto e um relógio" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btn_planejar" style="@style/PrimaryButton" android:text="Planejar sessão" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btn_historico" style="@style/SecondaryButton" android:text="Abrir histórico" />
+</LinearLayout>
+</ScrollView>

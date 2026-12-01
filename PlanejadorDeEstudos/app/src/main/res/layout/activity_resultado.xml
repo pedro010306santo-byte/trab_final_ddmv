@@ -1,0 +1,17 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/fundo" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/fundo" android:padding="20dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:text="Resultado do plano" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:background="@drawable/painel" android:layout_marginTop="14dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Label" android:text="Sua sessão" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/texto_resumo" style="@style/Output" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:background="@drawable/painel" android:layout_marginTop="14dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Label" android:text="Estratégia aplicada" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/texto_estrategia" style="@style/Output" />
+</LinearLayout>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/texto_status" style="@style/Status" android:accessibilityLiveRegion="polite" android:visibility="gone" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btn_gravar" style="@style/PrimaryButton" android:text="Gravar no histórico" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btn_ver_historico" style="@style/SecondaryButton" android:text="Ver histórico" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btn_voltar" style="@style/SecondaryButton" android:text="Voltar" />
+</LinearLayout>
+</ScrollView>

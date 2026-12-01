@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Estudos" parent="Theme.Estudos.Base">
+        <item name="android:navigationBarColor">@color/fundo</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

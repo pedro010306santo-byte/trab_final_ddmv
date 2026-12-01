@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/fundo" android:padding="20dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:text="Histórico de estudos" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/texto_contagem" style="@style/Body" />
+<FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="16dp">
+<ListView android:id="@+id/lista_planos" android:layout_width="match_parent" android:layout_height="match_parent" android:dividerHeight="8dp" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/texto_vazio" style="@style/Body" android:text="Nenhum plano gravado ainda." />
+</FrameLayout>
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btn_voltar" style="@style/SecondaryButton" android:text="Voltar" />
+</LinearLayout>

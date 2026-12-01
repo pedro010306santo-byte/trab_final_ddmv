@@ -1,0 +1,26 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/fundo" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/fundo" android:padding="20dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:text="Planejar sessão" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:background="@drawable/painel" android:layout_marginTop="14dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Label" android:labelFor="@+id/campo_disciplina" android:text="Disciplina" />
+<EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/campo_disciplina" style="@style/Field" android:hint="Ex.: Matemática" android:inputType="textCapSentences" android:maxLength="60" android:singleLine="true" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Label" android:labelFor="@+id/campo_minutos" android:text="Tempo de estudo" />
+<EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/campo_minutos" style="@style/Field" android:hint="Minutos (1 a 480)" android:inputType="number" android:maxLength="3" android:singleLine="true" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:background="@drawable/painel" android:layout_marginTop="14dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Label" android:text="Modo foco" />
+<ToggleButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/toggle_foco" style="@style/SecondaryButton" android:textOn="Foco ligado" android:textOff="Foco desligado" android:contentDescription="Modo foco" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Label" android:text="Atividades" />
+<CheckBox android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/check_revisao" android:text="Revisão" />
+<CheckBox android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/check_exercicios" android:text="Exercícios" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Label" android:text="Prioridade" />
+<RadioGroup android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/grupo_prioridade" android:orientation="horizontal">
+<RadioButton android:id="@+id/radio_baixa" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Baixa" />
+<RadioButton android:id="@+id/radio_alta" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Alta" />
+</RadioGroup>
+</LinearLayout>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/texto_erro" style="@style/Status" android:accessibilityLiveRegion="polite" android:visibility="gone" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btn_calcular" style="@style/PrimaryButton" android:text="Calcular plano" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btn_voltar" style="@style/SecondaryButton" android:text="Voltar" />
+</LinearLayout>
+</ScrollView>
