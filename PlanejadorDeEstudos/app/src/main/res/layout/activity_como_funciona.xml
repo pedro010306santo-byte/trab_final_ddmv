@@ -1,0 +1,94 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/titulo_como_funciona"
+            style="@style/Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityHeading="true"
+            android:text="Como funciona" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/painel"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                style="@style/Label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityHeading="true"
+                android:text="Preencha o plano" />
+
+            <TextView
+                style="@style/Output"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Informe a disciplina e de 1 a 480 minutos. Marque Revisão, Exercícios ou as duas atividades e escolha a prioridade." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/painel"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                style="@style/Label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityHeading="true"
+                android:text="Entenda os blocos" />
+
+            <TextView
+                style="@style/Output"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Foco ligado ou prioridade alta gera blocos de até 25 minutos e pausas de 5 minutos. Com o foco desligado e prioridade baixa, são blocos de até 50 minutos e pausas de 10 minutos." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/painel"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                style="@style/Label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityHeading="true"
+                android:text="Consulte seus planos" />
+
+            <TextView
+                style="@style/Output"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="O tempo total soma estudo e pausas entre blocos. Toque em Gravar no histórico para guardar o plano neste dispositivo e consulte-o em Abrir histórico." />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_voltar"
+            style="@style/SecondaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Voltar" />
+    </LinearLayout>
+</ScrollView>

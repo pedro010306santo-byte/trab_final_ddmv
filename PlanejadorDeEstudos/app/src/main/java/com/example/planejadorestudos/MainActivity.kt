@@ -18,5 +18,8 @@ class MainActivity : Activity() {
         binding.btnHistorico.setOnClickListener {
             startActivity(Intent(this, HistoricoActivity::class.java))
         }
+        binding.btnComoFunciona.setOnClickListener {
+            startActivity(Intent(this, ComoFuncionaActivity::class.java))
+        }
     }
 }
